@@ -15,4 +15,10 @@ public class StudentController {
     public List<Student> getStudents() {
         return students;
     }
+    public void listStudents() {
+        System.out.println("=== LISTA DE ESTUDIANTES ===");
+        for (Student s : students) {
+            System.out.println(s);
+        }
+    }
 }
